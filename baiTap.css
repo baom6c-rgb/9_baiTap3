@@ -1,0 +1,35 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 30px;
+}
+
+#display {
+    width: 240px;
+    height: 40px;
+    font-size: 20px;
+    padding: 5px;
+    margin-bottom: 15px;
+    border: 2px solid #333;
+    border-radius: 5px;
+    text-align: right;
+}
+
+table {
+    margin: 0 auto;
+    border-spacing: 10px;
+}
+
+button {
+    width: 50px;
+    height: 50px;
+    font-size: 18px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+}
+
+
+
+
